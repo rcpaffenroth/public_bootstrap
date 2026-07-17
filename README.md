@@ -21,3 +21,10 @@ lxc rm --force test
 lxc launch images:ubuntu/24.04 test
 lxc exec test -- bash -c "wget https://raw.githubusercontent.com/rcpaffenroth/public_bootstrap/master/RUNME.sh -O - | bash"
 ```
+
+## mise
+
+```bash
+curl https://mise.run/bash | sh
+source ~/.basrc
+```
