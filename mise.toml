@@ -1,0 +1,6 @@
+[tools]
+python = "3.13"
+gh = "2.96.0"
+yq = "latest"
+sops = "latest"
+age = "latest"
